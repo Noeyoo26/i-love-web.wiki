@@ -1,4 +1,4 @@
-# **vandaag hebben we een breakdown schets gemaakt van de HvA website**
+# Vandaag hebben we een breakdown schets gemaakt van de HvA website
 dit heb ik geleerd daaruit :) 
 
 ## Structurele containers:
