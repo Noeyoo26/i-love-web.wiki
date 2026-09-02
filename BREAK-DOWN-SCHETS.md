@@ -1,3 +1,11 @@
+# **vandaag hebben we een breakdown schets gemaakt van de HvA website**
+dit heb ik geleerd daaruit :) 
+
+## Structurele containers:
+<header> voor de bovennavigatie, zoekbalk en het HvA-logo.
+<main> als grote wrapper voor alle unieke inhoud van de pagina.
+<footer> voor de contactgegevens, handige links en de secundaire navigatie onderaan.
+
 ## 1. Het nut
 Direct overzicht: Je zet de visuele lay-out meteen om naar een logische HTML-structuur (zoals <header>, <main>, <section> en <footer>).
 Slimmer coderen: Je ziet vooraf welke elementen wrappers/containers nodig hebben en hoe de hiërarchie (parent-child) in elkaar zit.
@@ -9,13 +17,6 @@ HTML-labels: Noteer de beoogde HTML-tags direct bij de vakken (bijv. <nav>, <asi
 Hiërarchie: Laat duidelijk zien welke elementen binnen andere elementen vallen (nesting).
 Grid & Flexbox logica: Geef aan welke rij- of kolominrichting een container krijgt.
 
-**vandaag hebben we een breakdown schets gemaakt van de HvA website**
-dit heb ik geleerd daaruit :) 
-
-## Structurele containers:
-<header> voor de bovennavigatie, zoekbalk en het HvA-logo.
-<main> als grote wrapper voor alle unieke inhoud van de pagina.
-<footer> voor de contactgegevens, handige links en de secundaire navigatie onderaan.
 
 ## Inhoudelijke blokken (Nesting & Grid):
 <nav> voor de hoofdmenubalk.
