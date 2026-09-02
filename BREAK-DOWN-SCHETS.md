@@ -1,7 +1,13 @@
 # Vandaag hebben we een breakdown schets gemaakt van de HvA website
 dit heb ik geleerd daaruit :) 
 
-## Structurele containers:
+### ## Inhoudelijke blokken (Nesting & Grid):
+<nav> voor de hoofdmenubalk.
+<section> of <article> voor de verschillende themablokken (zoals 'Kies je opleiding', nieuwsberichten of evenementen).
+<form> met <input>-elementen voor de zoekfunctie.
+<ul> en <li> voor de lijstjes met links.
+
+### ## Structurele containers:
 <header> voor de bovennavigatie, zoekbalk en het HvA-logo.
 <main> als grote wrapper voor alle unieke inhoud van de pagina.
 <footer> voor de contactgegevens, handige links en de secundaire navigatie onderaan.
@@ -16,13 +22,6 @@ Blokstructuur: Teken strakke kaders rondom contentblokken om HTML-elementen (div
 HTML-labels: Noteer de beoogde HTML-tags direct bij de vakken (bijv. <nav>, <aside>, <img>).
 Hiërarchie: Laat duidelijk zien welke elementen binnen andere elementen vallen (nesting).
 Grid & Flexbox logica: Geef aan welke rij- of kolominrichting een container krijgt.
-
-
-## Inhoudelijke blokken (Nesting & Grid):
-<nav> voor de hoofdmenubalk.
-<section> of <article> voor de verschillende themablokken (zoals 'Kies je opleiding', nieuwsberichten of evenementen).
-<form> met <input>-elementen voor de zoekfunctie.
-<ul> en <li> voor de lijstjes met links.
 
 BRON> https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 
