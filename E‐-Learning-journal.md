@@ -19,6 +19,22 @@ UX/UI-designer. Hij bedoelt dat visuele hiërarchie bepaalt waar de gebruiker al
 
 Bronen: https://www.figma.com/resource-library/ui-design-principles/
         https://principles.design/examples/principles-of-user-interface-design
-
 ***
+
+## WEEK 4 22SEP 
+Dit zijn de drie onderwerpen die ik vandaag heb geleerd:
+
+1. Ik heb geleerd dat het belangrijk is om een briefing duidelijk en overzichtelijk te houden, zodat iedereen weet wat de bedoeling is.
+
+2. Ik heb geleerd dat goed luisteren en vragen stellen belangrijk is om ervoor te zorgen dat alles duidelijk is en er geen misverstanden ontstaan.
+
+3. Ik heb geleerd dat een goede voorbereiding en een duidelijke taakverdeling ervoor zorgen dat een briefing soepeler verloopt.
+
+Twee vragen die ik heb: 
+1. Hoe kan ik een briefing op een duidelijke en gestructureerde manier voorbereiden en uitvoeren?
+
+2. Hoe kan ik tijdens een briefing effectief doorvragen om de verwachtingen en benodigde informatie goed te begrijpen?
+
+Bronnen: https://github.com/fdnd-task/the-client-website/wiki/briefing-debriefing
+
 
